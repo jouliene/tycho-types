@@ -163,3 +163,6 @@ features = ["base64", "serde", "models", "sync", "abi"]
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(fuzzing)'] }
+
+[patch.crates-io]
+tycho-crypto = { git = "https://github.com/jouliene/tycho-crypto", rev = "2065336e1f897592d614ce418ea0e652a3400e10" }
